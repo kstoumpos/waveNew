@@ -10,4 +10,8 @@
     <string name="youtube">youtube</string>
     <string name="website">website</string>
     <string name="main_text">YOUR DEVOTIONAL ROCK</string>
+    <string name="now_playing">Now playing</string>
+    <string name="reconnecting">Reconnecting…</string>
+    <string name="playback_error">Can\'t reach the station. Check your connection and try again.</string>
+    <string name="no_app_for_link">No app found to open this link</string>
 </resources>

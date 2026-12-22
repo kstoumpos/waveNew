@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Single-colour sound wave: Android shows only the shape of a status bar icon. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M2.25,10h1.5v4h-1.5z M5.75,7h1.5v10h-1.5z M9.25,4h1.5v16h-1.5z M12.75,8h1.5v8h-1.5z M16.25,5.5h1.5v13.0h-1.5z M19.25,10h1.5v4h-1.5z" />
+</vector>
